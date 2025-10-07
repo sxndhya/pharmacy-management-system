@@ -1,0 +1,58 @@
+/* Base body styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background: url("phg.gif") no-repeat center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* GIF styling */
+.gif {
+    width: 150px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* Common button styles */
+.btn {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+/* Login button */
+.login-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.login-btn:hover {
+    background-color: #218838;
+}
+
+/* Register button */
+.register-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.register-btn:hover {
+    background-color: #0069d9;
+}

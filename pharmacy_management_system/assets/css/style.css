@@ -1,0 +1,49 @@
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffc0cb; /* Light pink */
+    color: #333;
+}
+
+/* Header */
+h1 {
+    background-color: #d63384; /* Dark pink/magenta */
+    color: white;
+    padding: 15px 20px;
+    margin: 0;
+}
+
+/* Welcome section */
+h2 {
+    margin: 20px;
+}
+
+/* Module links */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+ul li a {
+    display: block;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    color: #d63384;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+ul li a:hover {
+    background-color: #fdd7e4; /* Light pink hover */
+    border-color: #d63384;
+}
